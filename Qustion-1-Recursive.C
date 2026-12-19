@@ -46,7 +46,10 @@ int main(){
         end = clock();
 
         time_taken = (double)(end - start) / CLOCKS_PER_SEC;
-
+         if(time_taken > 600.0){
+            printf("Execution time exceeded 10 minutes. Terminating process.\n");
+            return 0;
+          }
         printf("Number of disks = %d | Execution time = %.6f seconds\n",
                i, time_taken);
     }
